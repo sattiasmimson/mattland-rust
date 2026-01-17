@@ -1,0 +1,15 @@
+[package]
+name = "mattland-rust"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+smithay = { version = "=0.7.0", features = ["backend_winit", "backend_udev", "backend_drm", "backend_libinput", "backend_session"] }
+# TODO: Uncomment when libdisplay-info system library is installed
+# smithay-drm-extras = "0.1"
+tracing = "0.1.44"
+tracing-subscriber = "0.3.22"
+libc = "0.2.178"
+xcursor = "0.3"
+
+
